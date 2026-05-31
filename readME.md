@@ -239,7 +239,6 @@ Semua grafik akan otomatis tersimpan sebagai file `.png` di folder yang sama.
 
 <div align="center">
 
-**Praktikum Analisis & Visualisasi Data**  
-Teknik Informatika | 2025
+**Praktikum Analisis & Visualisasi**
 
 </div>
